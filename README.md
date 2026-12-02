@@ -3,12 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-handle"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <img alt="Python" src="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Kubernetes" src="https://img.shields.io/badge/kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/pytorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/linux-333?style=flat-square&logo=linux&logoColor=white">
+  <a href="https://www.linkedin.com/in/shipra-sodhou-895846344"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:shipra.sodhou@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
+  <a href="https://www.docker.com"><img alt="Docker" src="https://img.shields.io/badge/docker-2496ED?style=flat-square&logo=docker&logoColor=white"></a>
+  <a href="https://kubernetes.io"><img alt="Kubernetes" src="https://img.shields.io/badge/kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"></a>
+  <a href="https://pytorch.org"><img alt="PyTorch" src="https://img.shields.io/badge/pytorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"></a>
+  <a href="https://www.kernel.org"><img alt="Linux" src="https://img.shields.io/badge/linux-333?style=flat-square&logo=linux&logoColor=white"></a>
 </p>
 
 ---
@@ -24,13 +25,13 @@ Everything here is open so you can read it before deciding whether it's any good
 
 | | |
 |---|---|
-| **[Linux Server Health Check](https://github.com/ship824/linux-server-healthcheck)** | Developed a Bash script to automate Linux system monitoring, including CPU usage, memory, disk space, uptime, running processes, network connectivity and system load. |
-| **[Critical Care Optimisation Application](https://github.com/ship824/critical-care-optimisation-app)** | Developed a web-based hospital resource management application using data structures and algorithms to support critical care optimisation through data-driven insights and decision support. |
-| **[Student Performance Prediction System](https://github.com/ship824/student-performance-prediction)** | Developed a machine learning application to predict secondary-school students' probability of passing and final grades using early-warning and in-term prediction models. |
+| **[Linux Server Health Check](https://github.com/ship824/linux-server-healthcheck)** | A Bash script that automates Linux system monitoring: CPU usage, memory, disk space, uptime, running processes, network connectivity and system load. |
+| **[Critical Care Optimisation Application](https://github.com/ship824/critical-care-optimisation-app)** | A web-based hospital resource management application, using data structures and algorithms to support critical care decisions with data-driven insight. |
+| **[Student Performance Prediction System](https://github.com/ship824/student-performance-prediction)** | A machine learning application that predicts secondary-school students' probability of passing and their final grades, with both early-warning and in-term models. |
 
 ### What I work with
 
-**Languages** Python, Bash, SQL, JavaScript, C and C++ are coursework rather than
+**Languages** Python, Bash, SQL and JavaScript. C and C++ are coursework rather than
 anything I've shipped.
 
 **Machine learning** PyTorch, scikit-learn, pandas, NumPy, Hugging Face Transformers,
@@ -44,4 +45,4 @@ MLflow
 
 ### Reach me
 
-[linkedin.com/in/shipra-sodhou-895846344](linkedin.com/in/shipra-sodhou-895846344) &nbsp;·&nbsp; shipra.sodhou@gmail.com 
+[linkedin.com/in/shipra-sodhou-895846344](https://www.linkedin.com/in/shipra-sodhou-895846344) &nbsp;·&nbsp; [shipra.sodhou@gmail.com](mailto:shipra.sodhou@gmail.com)
