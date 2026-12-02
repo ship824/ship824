@@ -13,7 +13,7 @@
 
 ---
 
-Final year BSc (Hons) Information Technology student at Curtin University Mauritius,
+Final year BSc Information Technology student at Curtin University Mauritius,
 working mainly in DevOps and machine learning.
 
 Most of what I build sits between the two: training a model is the short part, getting it
