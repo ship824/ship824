@@ -44,4 +44,4 @@ MLflow
 
 ### Reach me
 
-[linkedin.com/in/your-handle](linkedin.com/in/shipra-sodhou-895846344) &nbsp;·&nbsp; shipra.sodhou@gmail.com 
+[linkedin.com/in/shipra-sodhou-895846344](linkedin.com/in/shipra-sodhou-895846344) &nbsp;·&nbsp; shipra.sodhou@gmail.com 
