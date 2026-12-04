@@ -14,7 +14,7 @@
 
 ---
 
-IT Professional in Mauritius,
+I am a Final-Year BSc IT student at Curtin University Mauritius,
 working mainly in DevOps and Machine Learning.
 
 Most of what I build sits between the two: training a model is the short part, getting it
