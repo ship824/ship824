@@ -37,7 +37,7 @@ anything I've shipped.
 **Machine learning** PyTorch, scikit-learn, pandas, NumPy, Hugging Face Transformers,
 MLflow
 
-**DevOps** Docker, Kubernetes, GitHub Actions, Terraform, Ansible, Nginx
+**DevOps** Docker, Kubernetes, GitHub Actions, Terraform, Ansible, Nginx, Apache
 
 **Cloud** AWS, Azure, container registries, object storage, managed Postgres
 
