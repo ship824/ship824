@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ship824.github.io"><img alt="Website" src="https://img.shields.io/badge/ship824.github.io-1B3A32?style=flat-square&logo=githubpages&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/shipra-sodhou-895846344"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:shipra.sodhou@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
@@ -18,7 +19,8 @@ I am a Final-Year BSc IT student at Curtin University Mauritius, interested main
 
 Most of what I build sits between the two: training a model is the short part, getting it
 reproducible, containerised and running somewhere other than my laptop is the rest of it.
-Everything here is open so you can read it before deciding whether it's any good.
+Everything here is open so you can read it before deciding whether it's any good. There is a
+longer write-up of each project, plus my background, at **[ship824.github.io](https://ship824.github.io)**.
 
 ### What I've built
 
