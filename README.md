@@ -15,7 +15,7 @@
 
 ---
 
-I am a Final-Year BSc IT student at Curtin University Mauritius, interested mainly in Data Analysis, DevOps and Machine Learning.
+I am a Final-Year BSc IT student at Curtin University Mauritius with an interest in Data Analysis, DevOps, Cybersecurity and Machine Learning.
 
 Most of what I build sits between the two: training a model is the short part, getting it
 reproducible, containerised and running somewhere other than my laptop is the rest of it.
