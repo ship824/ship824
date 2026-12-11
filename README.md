@@ -17,10 +17,9 @@
 
 I am a Final-Year BSc IT student at Curtin University with an interest in Data Analysis, DevOps, Cybersecurity and Machine Learning.
 
-Most of what I build sits between the two: training a model is the short part, getting it
-reproducible, containerised and running somewhere other than my laptop is the rest of it.
-Everything here is open so you can read it before deciding whether it's any good. There is a
-longer write-up of each project, plus my background, at **[ship824.github.io](https://ship824.github.io)**.
+My work focuses on bridging the gap between development and practical deployment. While building and training a model is an important part of the process, I am equally interested in making solutions reproducible, containerised and deployable beyond a local development environment.
+
+I believe in transparency and open-source development, so my projects are publicly available for anyone to explore and evaluate. You can find detailed project documentation, technical explanations and more about my background at [ship824.github.io](https://ship824.github.io/).
 
 ### What I've built
 
@@ -43,7 +42,7 @@ MLflow
 
 **Cloud** AWS, Azure, container registries, object storage, managed Postgres
 
-**Everything else** Git, Linux, Prometheus, Grafana, pytest, Jupyter, Microsoft Power BI
+**Other Technologies** Git, Linux, Prometheus, Grafana, pytest, Jupyter, Microsoft Power BI
 
 ### Reach me
 
