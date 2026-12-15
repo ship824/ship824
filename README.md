@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://ship824.github.io"><img alt="Website" src="https://img.shields.io/badge/ship824.github.io-1B3A32?style=flat-square&logo=githubpages&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/shipra-sodhou-895846344"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/shipra-sodhou"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:shipra.sodhou@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
   <a href="https://www.docker.com"><img alt="Docker" src="https://img.shields.io/badge/docker-2496ED?style=flat-square&logo=docker&logoColor=white"></a>
@@ -46,4 +46,4 @@ MLflow
 
 ### Reach me
 
-[linkedin.com/in/shipra-sodhou-895846344](https://www.linkedin.com/in/shipra-sodhou-895846344) &nbsp;·&nbsp; [shipra.sodhou@gmail.com](mailto:shipra.sodhou@gmail.com)
+[linkedin.com/in/shipra-sodhou](https://www.linkedin.com/in/shipra-sodhou) &nbsp;·&nbsp; [shipra.sodhou@gmail.com](mailto:shipra.sodhou@gmail.com)
