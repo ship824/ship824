@@ -32,7 +32,7 @@ I believe in transparency and open-source development, so my projects are public
 
 ### What I work with
 
-**Languages** Python, Bash, SQL, JavaScript, C and C++
+**Languages** Python, Bash, SQL, JavaScript, C, C++, HTML and CSS
 
 **Machine learning** PyTorch, scikit-learn, pandas, NumPy, Hugging Face Transformers,
 MLflow
