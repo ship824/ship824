@@ -15,7 +15,7 @@
 
 ---
 
-I am a Final-Year BSc IT student at Curtin University with an interest in Data Analysis, DevOps, Cybersecurity and Machine Learning.
+I am a Final-Year BSc IT student at Curtin University with an interest in Python & Linux, DevOps and Machine Learning.
 
 My work focuses on bridging the gap between development and practical deployment. While building and training a model is an important part of the process, I am equally interested in making solutions reproducible, containerised and deployable beyond a local development environment.
 
