@@ -28,7 +28,7 @@ I believe in transparency and open-source development, so my projects are public
 | **[Linux Server Health Check](https://github.com/ship824/linux-server-healthcheck)** | A Bash script that automates Linux system monitoring: CPU usage, memory, disk space, uptime, running processes, network connectivity and system load. |
 | **[Critical Care Optimisation Application](https://github.com/ship824/critical-care-optimisation-app)** | A web-based hospital resource management application, using data structures and algorithms to support critical care decisions with data-driven insight. |
 | **[Student Performance Prediction System](https://github.com/ship824/student-performance-prediction)** | A machine learning web application that predicts whether a student will pass their final exam from their results earlier in the year, so that teachers can support students at risk in time. |
-| **[Retail Sales Analytics System](https://github.com/ship824/powerbi-retail-sales)** | A Power BI retail sales analytics project featuring a star-schema data model, 40+ DAX measures, and interactive dashboards. |
+| **[Retail Sales Analytics System](https://github.com/ship824/powerbi-retail-sales)** | A Power BI retail sales analytics project featuring a star-schema data model and 40+ DAX measures to analyse sales performance and business KPIs. |
 | **[Memory Asst](https://github.com/ship824/memory_asst)** | An open-source desktop automation application for Windows and Linux (X11), supporting mouse and keyboard recording and playback, task scheduling, image recognition, OCR and screen recording. Focused on Windows application testing and UI improvements, collaborating with another developer responsible for Linux (X11) development and testing. |
 
 ### What I work with
