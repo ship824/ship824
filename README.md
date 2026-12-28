@@ -31,7 +31,7 @@ You can find detailed project documentation, technical explanations and more abo
 
 ### What I work with
 
-**Languages** Python, Bash, SQL, JavaScript, C, C++, HTML and CSS
+**Languages** Python, Go (Golang), Bash, SQL, JavaScript, C, C++, HTML and CSS
 
 **Machine learning** PyTorch, scikit-learn, pandas, NumPy, Hugging Face Transformers,
 MLflow
