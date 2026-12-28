@@ -15,7 +15,9 @@
 
 ---
 
-I am an independent software developer, currently in the final phase of a BSc in Information Technology. My work focuses on bridging the gap between development and practical deployment. While building and training a model is an important part of the process, I am equally interested in making solutions reproducible, containerised and deployable beyond a local development environment. I believe in transparency and open-source development, so my projects are publicly available for anyone to explore and evaluate. You can find detailed project documentation, technical explanations and more about my background at [ship824.github.io](https://ship824.github.io/).
+I am an independent software developer, currently in the final phase of a BSc in Information Technology. My work focuses on bridging the gap between development and practical deployment. While building and training a model is an important part of the process, I am equally interested in making solutions reproducible, containerised and deployable beyond a local development environment. I believe in transparency and open-source development, so my projects are publicly available for anyone to explore and evaluate. 
+
+You can find detailed project documentation, technical explanations and more about my background at [ship824.github.io](https://ship824.github.io/).
 
 ### What I've built
 
