@@ -41,7 +41,7 @@ MLflow
 
 **Cloud** AWS, Azure, container registries, object storage, managed Postgres
 
-**Other Technologies** Git, Linux, Prometheus, Grafana, pytest, Jupyter, Microsoft Power BI
+**Other Technologies** Git, Prometheus, Grafana, pytest, Jupyter, Microsoft Power BI
 
 ### Reach me
 
