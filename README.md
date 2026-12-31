@@ -23,7 +23,7 @@ You can find detailed project documentation, technical explanations and more abo
 
 | | |
 |---|---|
-| **[Linux Server Health Check](https://github.com/ship824/linux-server-healthcheck)** | A multi-server Linux health monitoring and troubleshooting agent with ML anomaly detection and guided root-cause reports. |
+| **[Linux Server Health Check](https://github.com/ship824/linux-server-healthcheck)** | A prototype multi-server Linux health monitoring and troubleshooting agent with ML anomaly detection and guided root-cause reports. |
 | **[Critical Care Optimisation Application](https://github.com/ship824/critical-care-optimisation-app)** | A web-based hospital resource management application, using data structures and algorithms to support critical care decisions with data-driven insight. |
 | **[Student Performance Prediction System](https://github.com/ship824/student-performance-prediction)** | A machine learning web application that predicts whether a student will pass their final exam from their results earlier in the year, so that teachers can support students at risk in time. Supports individual and batch predictions. |
 | **[Retail Sales Analytics System](https://github.com/ship824/powerbi-retail-sales)** | A Power BI retail sales analytics project featuring a star-schema data model and 40+ DAX measures to analyse sales performance and business KPIs. |
