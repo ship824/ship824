@@ -30,19 +30,6 @@ You can find detailed project documentation, technical explanations and more abo
 | **[Memory Asst](https://github.com/ship824/memory_asst)** | An open-source desktop automation application for Windows and Linux (X11), supporting mouse and keyboard recording and playback, task scheduling, image recognition, OCR and screen recording.|
 
 
-### What I work with
-
-**Languages** Python, Go (Golang), Bash, SQL, JavaScript, C, C++, HTML and CSS
-
-**Machine learning** PyTorch, scikit-learn, pandas, NumPy, Hugging Face Transformers,
-MLflow
-
-**DevOps** Docker, Kubernetes, GitHub Actions, Terraform, Ansible, Apache
-
-**Cloud** AWS, Azure, container registries, object storage, managed Postgres
-
-**Other Technologies** Git, Prometheus, Grafana, pytest, Jupyter, Microsoft Power BI
-
 ### Reach me
 
 [linkedin.com/in/shipra-sodhou](https://www.linkedin.com/in/shipra-sodhou) &nbsp;·&nbsp; [shipra.sodhou@gmail.com](mailto:shipra.sodhou@gmail.com)
