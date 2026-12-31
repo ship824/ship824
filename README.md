@@ -37,7 +37,7 @@ You can find detailed project documentation, technical explanations and more abo
 **Machine learning** PyTorch, scikit-learn, pandas, NumPy, Hugging Face Transformers,
 MLflow
 
-**DevOps** Docker, Kubernetes, GitHub Actions, Terraform, Ansible, Nginx, Apache
+**DevOps** Docker, Kubernetes, GitHub Actions, Terraform, Ansible, Apache
 
 **Cloud** AWS, Azure, container registries, object storage, managed Postgres
 
