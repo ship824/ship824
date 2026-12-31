@@ -19,7 +19,7 @@ I am an independent software developer, currently in the final phase of a BSc in
 
 You can find detailed project documentation, technical explanations and more about my background at [ship824.github.io](https://ship824.github.io/).
 
-### Projects
+### Key Projects
 
 | | |
 |---|---|
